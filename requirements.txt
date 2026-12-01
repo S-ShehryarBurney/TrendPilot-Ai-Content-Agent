@@ -1,0 +1,6 @@
+langgraph
+langchain-core
+langchain-ollama
+tavily-python
+pydantic
+rich>=12.4.4,<14
